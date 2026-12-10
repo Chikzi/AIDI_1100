@@ -1,0 +1,6 @@
+{
+  "name": "00_prevalence_benchmark",
+  "model": "prevalence_benchmark",
+  "features": ["zipcode", "bldgclass", "landuse", "log_lotarea", "building_age", "yearbuilt_missing", "floor_area_per_res_unit", "numfloors"],
+  "pre_run_expectation": "This sets the Brier reference from each training fold's prevalence; feature models should improve it to justify property complexity."
+}

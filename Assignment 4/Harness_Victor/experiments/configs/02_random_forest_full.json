@@ -1,0 +1,10 @@
+{
+  "name": "02_random_forest_full",
+  "model": "random_forest",
+  "features": ["zipcode", "bldgclass", "landuse", "log_lotarea", "building_age", "yearbuilt_missing", "floor_area_per_res_unit", "numfloors"],
+  "standardize_numeric": false,
+  "n_iter": 20,
+  "parameter_grid": {"max_depth": [4, 8, 12, null], "min_samples_leaf": [5, 10, 20], "max_features": ["sqrt", 0.7, 1.0], "class_weight": [null]},
+  "pre_run_expectation": "Test whether nonlinear interactions improve temporal-CV Brier over regularized logistic regression; expect possible gain but more fold variability.",
+  "comparison": "Model-family comparison against 01_logistic_full; features and folds are held fixed."
+}

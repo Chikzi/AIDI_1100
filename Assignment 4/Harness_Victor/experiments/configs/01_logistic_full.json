@@ -1,0 +1,10 @@
+{
+  "name": "01_logistic_full",
+  "model": "logistic_regression",
+  "features": ["zipcode", "bldgclass", "landuse", "log_lotarea", "building_age", "yearbuilt_missing", "floor_area_per_res_unit", "numfloors"],
+  "standardize_numeric": true,
+  "n_iter": 20,
+  "parameter_grid": {"C": [0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0], "penalty": ["l1", "l2"], "class_weight": [null]},
+  "pre_run_expectation": "Interpretable regularized baseline; expect lower Brier than prevalence if the A3 property features contain stable signal.",
+  "comparison": "Reference run for model-family, feature-set, and preprocessing comparisons."
+}
