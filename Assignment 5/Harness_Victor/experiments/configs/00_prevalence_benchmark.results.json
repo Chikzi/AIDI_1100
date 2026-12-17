@@ -1,0 +1,60 @@
+{
+  "experiment": "00_prevalence_benchmark",
+  "model": "prevalence_benchmark",
+  "config_path": "experiments\\configs\\00_prevalence_benchmark.json",
+  "data_path": "C:\\Users\\User\\OneDrive\\Desktop\\Harness_Victor\\data\\processed\\queens_2025_labeled.csv",
+  "primary_metric": "Brier score (lower is better)",
+  "development_window": "2025-01-01 through 2025-06-30",
+  "feature_order": [
+    "zipcode",
+    "bldgclass",
+    "landuse",
+    "log_lotarea",
+    "building_age",
+    "yearbuilt_missing",
+    "floor_area_per_res_unit",
+    "numfloors"
+  ],
+  "pre_run_expectation": "This sets the Brier reference from each training fold's prevalence; feature models should improve it to justify property complexity.",
+  "comparison": null,
+  "mean_brier_score": 0.24780085183277212,
+  "mean_roc_auc": 0.5,
+  "folds": [
+    {
+      "fold": "train_through_02_validate_03",
+      "train_rows": 1233,
+      "validation_rows": 587,
+      "train_positive_share": 0.5206812652068127,
+      "validation_positive_share": 0.555366269165247,
+      "brier_score": 0.248137625738318,
+      "roc_auc": 0.5
+    },
+    {
+      "fold": "train_through_03_validate_04",
+      "train_rows": 1820,
+      "validation_rows": 629,
+      "train_positive_share": 0.5318681318681319,
+      "validation_positive_share": 0.5516693163751988,
+      "brier_score": 0.24772236865320255,
+      "roc_auc": 0.5
+    },
+    {
+      "fold": "train_through_04_validate_05",
+      "train_rows": 2449,
+      "validation_rows": 662,
+      "train_positive_share": 0.5369538587178441,
+      "validation_positive_share": 0.5498489425981873,
+      "brier_score": 0.24768136611012367,
+      "roc_auc": 0.5
+    },
+    {
+      "fold": "train_through_05_validate_06",
+      "train_rows": 3111,
+      "validation_rows": 639,
+      "train_positive_share": 0.5396978463516554,
+      "validation_positive_share": 0.5492957746478874,
+      "brier_score": 0.24766204682944432,
+      "roc_auc": 0.5
+    }
+  ]
+}

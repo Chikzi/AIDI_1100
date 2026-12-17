@@ -1,0 +1,248 @@
+{
+  "experiment": "02_random_forest_full",
+  "model": "random_forest",
+  "config_path": "experiments\\configs\\02_random_forest_full.json",
+  "data_path": "C:\\Users\\User\\OneDrive\\Desktop\\Harness_Victor\\data\\processed\\queens_2025_labeled.csv",
+  "primary_metric": "Brier score (lower is better)",
+  "development_window": "2025-01-01 through 2025-06-30",
+  "feature_order": [
+    "zipcode",
+    "bldgclass",
+    "landuse",
+    "log_lotarea",
+    "building_age",
+    "yearbuilt_missing",
+    "floor_area_per_res_unit",
+    "numfloors"
+  ],
+  "pre_run_expectation": "Test whether nonlinear interactions improve temporal-CV Brier over regularized logistic regression; expect possible gain but more fold variability.",
+  "comparison": "Model-family comparison against 01_logistic_full; features and folds are held fixed.",
+  "mean_brier_score": 0.19758452636484206,
+  "mean_roc_auc": 0.7587062252876101,
+  "best_params": {
+    "min_samples_leaf": 5,
+    "max_features": 0.7,
+    "max_depth": 12,
+    "class_weight": null
+  },
+  "folds": [
+    {
+      "fold": "train_through_02_validate_03",
+      "train_rows": 1233,
+      "validation_rows": 587,
+      "train_positive_share": 0.5206812652068127,
+      "validation_positive_share": 0.555366269165247,
+      "brier_score": 0.20041763075707442,
+      "roc_auc": 0.7513515737019016
+    },
+    {
+      "fold": "train_through_03_validate_04",
+      "train_rows": 1820,
+      "validation_rows": 629,
+      "train_positive_share": 0.5318681318681319,
+      "validation_positive_share": 0.5516693163751988,
+      "brier_score": 0.20433455548500068,
+      "roc_auc": 0.7401588080201116
+    },
+    {
+      "fold": "train_through_04_validate_05",
+      "train_rows": 2449,
+      "validation_rows": 662,
+      "train_positive_share": 0.5369538587178441,
+      "validation_positive_share": 0.5498489425981873,
+      "brier_score": 0.18638749817655628,
+      "roc_auc": 0.7864195368389999
+    },
+    {
+      "fold": "train_through_05_validate_06",
+      "train_rows": 3111,
+      "validation_rows": 639,
+      "train_positive_share": 0.5396978463516554,
+      "validation_positive_share": 0.5492957746478874,
+      "brier_score": 0.1991984210407368,
+      "roc_auc": 0.7568949825894271
+    }
+  ],
+  "tuning_candidates": [
+    {
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": 1.0,
+        "max_depth": null,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.19986626137080035
+    },
+    {
+      "params": {
+        "min_samples_leaf": 10,
+        "max_features": 0.7,
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.19928887225854772
+    },
+    {
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": 1.0,
+        "max_depth": 12,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.1998621289552245
+    },
+    {
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.7,
+        "max_depth": null,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.199758235146336
+    },
+    {
+      "params": {
+        "min_samples_leaf": 10,
+        "max_features": 1.0,
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.1988058913463865
+    },
+    {
+      "params": {
+        "min_samples_leaf": 10,
+        "max_features": 0.7,
+        "max_depth": null,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.19915251638850437
+    },
+    {
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.7,
+        "max_depth": 12,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.19758452636484206
+    },
+    {
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.7,
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.198206374502714
+    },
+    {
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": 1.0,
+        "max_depth": 4,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.2106031280644402
+    },
+    {
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": 1.0,
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.20017859235051547
+    },
+    {
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.209453468748573
+    },
+    {
+      "params": {
+        "min_samples_leaf": 10,
+        "max_features": 1.0,
+        "max_depth": null,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.19950707267707898
+    },
+    {
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "max_depth": 4,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.22092055647061865
+    },
+    {
+      "params": {
+        "min_samples_leaf": 10,
+        "max_features": 0.7,
+        "max_depth": 4,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.21019165450558824
+    },
+    {
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": "sqrt",
+        "max_depth": null,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.2116099944170555
+    },
+    {
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 1.0,
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.19802538848904702
+    },
+    {
+      "params": {
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "max_depth": 12,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.20640472075465907
+    },
+    {
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": 0.7,
+        "max_depth": 4,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.21072715594445415
+    },
+    {
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": "sqrt",
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.21409133986773257
+    },
+    {
+      "params": {
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "max_depth": 4,
+        "class_weight": null
+      },
+      "mean_brier_score": 0.22135239517334765
+    }
+  ]
+}

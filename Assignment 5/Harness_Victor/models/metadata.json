@@ -1,0 +1,27 @@
+{
+  "model_version": "a4-2025-01_logistic_full-v1",
+  "selected_config": "01_logistic_full",
+  "training_date_range": {
+    "start": "2025-01-02",
+    "end": "2025-06-30"
+  },
+  "training_split": "January\u2013June 2025 development rows only",
+  "pluto_version": "24v2",
+  "feature_module": "pipeline.features",
+  "feature_list_in_order": [
+    "zipcode",
+    "bldgclass",
+    "landuse",
+    "log_lotarea",
+    "building_age",
+    "yearbuilt_missing",
+    "floor_area_per_res_unit",
+    "numfloors"
+  ],
+  "decision_threshold": 0.5,
+  "threshold_rule": "probability >= 0.5 => above_median",
+  "primary_metric": "Brier score",
+  "cross_validation_brier_score": 0.19662658365800045,
+  "final_holdout_brier_score": 0.18846932518345993,
+  "model_artifact": "selected_model.joblib"
+}

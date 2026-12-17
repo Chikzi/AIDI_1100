@@ -1,0 +1,10 @@
+{
+  "name": "04_logistic_without_scaling",
+  "model": "logistic_regression",
+  "features": ["zipcode", "bldgclass", "landuse", "log_lotarea", "building_age", "yearbuilt_missing", "floor_area_per_res_unit", "numfloors"],
+  "standardize_numeric": false,
+  "n_iter": 20,
+  "parameter_grid": {"C": [0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0], "penalty": ["l1", "l2"], "class_weight": [null]},
+  "pre_run_expectation": "Check the A3 scaling choice; expect standardization to help optimization and regularization balance for logistic regression.",
+  "comparison": "One-factor preprocessing comparison against 01_logistic_full; only numeric standardization is disabled."
+}

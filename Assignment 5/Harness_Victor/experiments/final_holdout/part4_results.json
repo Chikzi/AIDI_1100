@@ -1,0 +1,165 @@
+{
+  "selected_model": "01_logistic_full",
+  "selection_rule": "Lower January\u2013June expanding-fold mean Brier score between the two full-feature A3 model families.",
+  "selected_cv_brier_score": 0.19662658365800045,
+  "holdout_used_once": true,
+  "holdout_rows": 4144,
+  "development_positive_share": 0.5413333333333333,
+  "holdout_positive_share": 0.5308880308880309,
+  "holdout_brier_score": 0.18846932518345993,
+  "prevalence_benchmark_holdout_brier": 0.24915503389103388,
+  "holdout_roc_auc": 0.7849690188926299,
+  "threshold": 0.5,
+  "holdout_accuracy_at_0_5": 0.7128378378378378,
+  "feature_psi": {
+    "zipcode": {
+      "psi": 0.02793156352886361,
+      "bins": [
+        "11001",
+        "11004",
+        "11101",
+        "11102",
+        "11103",
+        "11104",
+        "11105",
+        "11106",
+        "11354",
+        "11355",
+        "11356",
+        "11357",
+        "11358",
+        "11360",
+        "11361",
+        "11362",
+        "11363",
+        "11364",
+        "11365",
+        "11366",
+        "11367",
+        "11368",
+        "11369",
+        "11370",
+        "11372",
+        "11373",
+        "11374",
+        "11375",
+        "11377",
+        "11378",
+        "11379",
+        "11385",
+        "11411",
+        "11412",
+        "11413",
+        "11414",
+        "11415",
+        "11416",
+        "11417",
+        "11418",
+        "11419",
+        "11420",
+        "11421",
+        "11422",
+        "11423",
+        "11426",
+        "11427",
+        "11428",
+        "11429",
+        "11432",
+        "11433",
+        "11434",
+        "11435",
+        "11436",
+        "11691",
+        "11692",
+        "11693",
+        "11694",
+        "11697"
+      ]
+    },
+    "log_lotarea": {
+      "psi": 0.003065492278797761,
+      "bins": [
+        "(-inf, 7.601]",
+        "(7.601, 7.824]",
+        "(7.824, 8.076]",
+        "(8.076, 8.294]",
+        "(8.294, inf]"
+      ]
+    },
+    "building_age": {
+      "psi": 0.0022121083994318387,
+      "bins": [
+        "(-inf, 70.0]",
+        "(105.0, inf]",
+        "(70.0, 85.0]",
+        "(85.0, 95.0]",
+        "(95.0, 105.0]",
+        "MISSING"
+      ]
+    }
+  },
+  "shap_method": "LinearExplainer",
+  "shap_development_sample_rows": 100,
+  "top_mean_absolute_shap": [
+    {
+      "feature": "numeric__log_lotarea",
+      "mean_absolute_shap": 0.5420696544887342
+    },
+    {
+      "feature": "numeric__floor_area_per_res_unit",
+      "mean_absolute_shap": 0.424821226418306
+    },
+    {
+      "feature": "categorical__bldgclass_B2",
+      "mean_absolute_shap": 0.3451319861131313
+    },
+    {
+      "feature": "categorical__bldgclass_B3",
+      "mean_absolute_shap": 0.27620602702120634
+    },
+    {
+      "feature": "categorical__landuse_2",
+      "mean_absolute_shap": 0.2759157545757669
+    },
+    {
+      "feature": "categorical__bldgclass_A5",
+      "mean_absolute_shap": 0.22942426357050066
+    },
+    {
+      "feature": "categorical__bldgclass_B1",
+      "mean_absolute_shap": 0.1503209569806564
+    },
+    {
+      "feature": "categorical__bldgclass_C0",
+      "mean_absolute_shap": 0.10901266071435098
+    },
+    {
+      "feature": "numeric__building_age",
+      "mean_absolute_shap": 0.10650870995074398
+    },
+    {
+      "feature": "categorical__bldgclass_A8",
+      "mean_absolute_shap": 0.10160519275972346
+    },
+    {
+      "feature": "numeric__numfloors",
+      "mean_absolute_shap": 0.09977509772949142
+    },
+    {
+      "feature": "categorical__bldgclass_A1",
+      "mean_absolute_shap": 0.09670233220190433
+    },
+    {
+      "feature": "categorical__zipcode_11434",
+      "mean_absolute_shap": 0.06040545443087579
+    },
+    {
+      "feature": "categorical__zipcode_11697",
+      "mean_absolute_shap": 0.0581653875381984
+    },
+    {
+      "feature": "categorical__zipcode_11420",
+      "mean_absolute_shap": 0.04478585894833015
+    }
+  ]
+}

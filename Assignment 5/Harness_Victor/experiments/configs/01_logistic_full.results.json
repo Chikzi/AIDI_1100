@@ -1,0 +1,227 @@
+{
+  "experiment": "01_logistic_full",
+  "model": "logistic_regression",
+  "config_path": "experiments\\configs\\01_logistic_full.json",
+  "data_path": "C:\\Users\\User\\OneDrive\\Desktop\\Harness_Victor\\data\\processed\\queens_2025_labeled.csv",
+  "primary_metric": "Brier score (lower is better)",
+  "development_window": "2025-01-01 through 2025-06-30",
+  "feature_order": [
+    "zipcode",
+    "bldgclass",
+    "landuse",
+    "log_lotarea",
+    "building_age",
+    "yearbuilt_missing",
+    "floor_area_per_res_unit",
+    "numfloors"
+  ],
+  "pre_run_expectation": "Interpretable regularized baseline; expect lower Brier than prevalence if the A3 property features contain stable signal.",
+  "comparison": "Reference run for model-family, feature-set, and preprocessing comparisons.",
+  "mean_brier_score": 0.19662658365800045,
+  "mean_roc_auc": 0.7629009691373585,
+  "best_params": {
+    "penalty": "l1",
+    "class_weight": null,
+    "C": 1.0
+  },
+  "folds": [
+    {
+      "fold": "train_through_02_validate_03",
+      "train_rows": 1233,
+      "validation_rows": 587,
+      "train_positive_share": 0.5206812652068127,
+      "validation_positive_share": 0.555366269165247,
+      "brier_score": 0.1970824880532651,
+      "roc_auc": 0.7607420727264178
+    },
+    {
+      "fold": "train_through_03_validate_04",
+      "train_rows": 1820,
+      "validation_rows": 629,
+      "train_positive_share": 0.5318681318681319,
+      "validation_positive_share": 0.5516693163751988,
+      "brier_score": 0.19572131091359507,
+      "roc_auc": 0.7632850982075338
+    },
+    {
+      "fold": "train_through_04_validate_05",
+      "train_rows": 2449,
+      "validation_rows": 662,
+      "train_positive_share": 0.5369538587178441,
+      "validation_positive_share": 0.5498489425981873,
+      "brier_score": 0.19509428302407641,
+      "roc_auc": 0.7656860756692971
+    },
+    {
+      "fold": "train_through_05_validate_06",
+      "train_rows": 3111,
+      "validation_rows": 639,
+      "train_positive_share": 0.5396978463516554,
+      "validation_positive_share": 0.5492957746478874,
+      "brier_score": 0.19860825264106524,
+      "roc_auc": 0.7618906299461854
+    }
+  ],
+  "tuning_candidates": [
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 0.003
+      },
+      "mean_brier_score": 0.25
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 3.0
+      },
+      "mean_brier_score": 0.19686141284574016
+    },
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 0.3
+      },
+      "mean_brier_score": 0.19975871479738044
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 0.003
+      },
+      "mean_brier_score": 0.22592209275234676
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 10.0
+      },
+      "mean_brier_score": 0.19723259178550268
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 0.03
+      },
+      "mean_brier_score": 0.205944505278568
+    },
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 300.0
+      },
+      "mean_brier_score": 0.19787469866679042
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 1.0
+      },
+      "mean_brier_score": 0.19687713322884243
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 0.01
+      },
+      "mean_brier_score": 0.21453658189942948
+    },
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 0.03
+      },
+      "mean_brier_score": 0.22059356937156058
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 30.0
+      },
+      "mean_brier_score": 0.19754960023228754
+    },
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 3.0
+      },
+      "mean_brier_score": 0.19681620923925336
+    },
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 100.0
+      },
+      "mean_brier_score": 0.19785701209184592
+    },
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 30.0
+      },
+      "mean_brier_score": 0.19773287650745167
+    },
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 0.01
+      },
+      "mean_brier_score": 0.24185953910488633
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 0.3
+      },
+      "mean_brier_score": 0.1978266559743328
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 300.0
+      },
+      "mean_brier_score": 0.19783242889942865
+    },
+    {
+      "params": {
+        "penalty": "l2",
+        "class_weight": null,
+        "C": 0.1
+      },
+      "mean_brier_score": 0.20025202434661776
+    },
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 1.0
+      },
+      "mean_brier_score": 0.19662658365800045
+    },
+    {
+      "params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 10.0
+      },
+      "mean_brier_score": 0.19744734821469298
+    }
+  ]
+}

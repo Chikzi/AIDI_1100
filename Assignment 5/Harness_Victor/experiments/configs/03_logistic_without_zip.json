@@ -1,0 +1,10 @@
+{
+  "name": "03_logistic_without_zip",
+  "model": "logistic_regression",
+  "features": ["bldgclass", "landuse", "log_lotarea", "building_age", "yearbuilt_missing", "floor_area_per_res_unit", "numfloors"],
+  "standardize_numeric": true,
+  "n_iter": 20,
+  "parameter_grid": {"C": [0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0], "penalty": ["l1", "l2"], "class_weight": [null]},
+  "pre_run_expectation": "Removing only ZIP tests whether property characteristics add predictive value beyond location context; expect Brier to worsen if ZIP carries real neighborhood signal.",
+  "comparison": "One-factor feature-set comparison against 01_logistic_full; only zipcode is removed."
+}
