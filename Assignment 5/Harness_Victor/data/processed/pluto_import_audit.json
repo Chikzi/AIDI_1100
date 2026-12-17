@@ -1,0 +1,8 @@
+{
+  "source": "data\\raw\\pluto_24v2.zip",
+  "storage": "CSV; one row per BBL, replaced atomically at each import",
+  "clean_rows": 323939,
+  "rejected_rows": 535073,
+  "rejects": "C:\\Users\\User\\OneDrive\\Desktop\\Harness_Victor\\data\\processed\\pluto_rejects.csv",
+  "key": "bbl"
+}
